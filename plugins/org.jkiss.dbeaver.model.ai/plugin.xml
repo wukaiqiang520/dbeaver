@@ -26,6 +26,12 @@
             promoted="true"
             supportsFunctions="false"
             fallbacks="copilot-pro"/>
+        <completionEngine id="deepseek"
+            label="DeepSeek"
+            icon="icons/engine_deepseek.svg"
+            class="org.jkiss.dbeaver.model.ai.engine.deepseek.DeepSeekEngine"
+            properties="org.jkiss.dbeaver.model.ai.engine.deepseek.DeepSeekProperties"
+            supportsFunctions="false"/>
     </extension>
 
     <extension point="com.dbeaver.ai.assistant">
